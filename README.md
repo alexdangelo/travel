@@ -2,7 +2,7 @@
 
 Alex D'Angelo's travel blog: <https://alexdangelo.com/travel/>
 
-Built with [Jekyll](https://jekyllrb.com). GitHub Pages publishes every push to `master`.
+Built with [Jekyll](https://jekyllrb.com). GitHub Pages publishes every push to `main`.
 
 ## Run locally
 
