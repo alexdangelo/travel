@@ -4,7 +4,6 @@ title: Canaveral National Seashore
 date: 2020-03-18 15:18:02 -0700
 description: ''
 tags:
-- Blog
 - Big Trip 2020
 - Florida
 - Parks
@@ -15,11 +14,11 @@ The [Canaveral National Seashore](https://www.nps.gov/cana/index.htm) is free to
 
 Just north of where the space shuttle and SpaceX rockets are launched at Kennedy Space Center. We can even see the NASA [Vehicle Assembly Building](https://en.wikipedia.org/wiki/Vehicle_Assembly_Building) towering over the jungle.
 
-![NASA's Vehicle Assembly Building on the horizon, seen over a wide stretch of trees](/travel/assets/uploads/2020-03-18-vehicle-assembly-building-vab-seen-from-canaveral.jpg)
+![NASA's Vehicle Assembly Building on the horizon, seen over a wide stretch of trees](/travel/assets/uploads/2020-03-18-vehicle-assembly-building-vab-seen-from-canaveral.jpg){:width="1024" height="683"}
 
 Very warm water, nice blue color. Sticky fine sand.
 
-![Blue ocean and a nearly empty beach beside plant-covered dunes](/travel/assets/uploads/2020-03-18-canaveral-national-seashore-beach.jpg)
+![Blue ocean and a nearly empty beach beside plant-covered dunes](/travel/assets/uploads/2020-03-18-canaveral-national-seashore-beach.jpg){:width="1024" height="683"}
 
 When we got back home, found out the Canaveral National Seashore is closing for an undetermined amount of time to reduce people gathering on the beach to reduce the spread of COVID-19 .
 

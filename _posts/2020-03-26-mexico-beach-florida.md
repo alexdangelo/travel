@@ -5,7 +5,6 @@ date: 2020-03-26 15:27:00 -0700
 description: Little Kid made it to his self-defined level 1,000,000 in standing in
   the waves...
 tags:
-- Blog
 - Big Trip 2020
 - Florida
 - Road Trip

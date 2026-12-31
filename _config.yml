@@ -23,4 +23,4 @@ plugins:
   - jekyll-sitemap
 
 include: [_pages]
-exclude: [Gemfile, Gemfile.lock, LICENSE, README.md, vendor]
+exclude: [Gemfile, Gemfile.lock, LICENSE, README.md, scripts, vendor]

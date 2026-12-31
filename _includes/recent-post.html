@@ -1,9 +1,0 @@
-<div class="recent-box">
-  <h2 class="recent-title">Recent post</h2>
-  <div class="recent-list">
-    {% for post in site.posts limit: 4 %}
-      <a href="{{ post.url | relative_url }}" class="recent-item"
-         style="background: url('{{ post.image | relative_url }}') center / cover no-repeat;"><span>{{ post.title }}</span></a>
-    {% endfor %}
-  </div>
-</div>

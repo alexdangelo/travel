@@ -5,13 +5,13 @@ layout: default
   {% include header.html %}
   <article class="article-page">
     <div class="page-image">
-      <div class="cover-image" style="background: url('{{ page.image | relative_url }}') center / cover no-repeat;"></div>
+      <img class="cover-image" src="{{ page.image | relative_url }}" alt="" fetchpriority="high">
     </div>
     <div class="wrapper">
       <div class="page-content">
         <div class="header-page">
           <h1 class="page-title">{{ page.title }}</h1>
-          <div class="page-date"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y, %b %d' }}</time></div>
+          <div class="page-date"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%b %-d, %Y' }}</time></div>
         </div>
         {{ content | replace: '<img ', '<img loading="lazy" ' }}
         <div class="page-footer">
@@ -23,7 +23,7 @@ layout: default
           </div>
         </div>
         {% include author-box.html %}
-        {% include recent-post.html %}
+        {% include post-nav.html %}
       </div>
     </div>
   </article>

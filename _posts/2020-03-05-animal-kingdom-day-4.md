@@ -5,7 +5,6 @@ date: 2020-03-05 13:05:00 -0800
 description: We made it into the park a minute after rope drop (when the park opens).
   Amazing.
 tags:
-- Blog
 - Big Trip 2020
 - Disney
 - Florida

@@ -4,7 +4,6 @@ title: Early mornings, late nights
 date: 2020-03-10 13:10:00 -0700
 description: We ignored our alarms to wake up in time for rope drop and slept in.
 tags:
-- Blog
 - Big Trip 2020
 - Disney
 - Florida

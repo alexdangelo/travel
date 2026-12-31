@@ -4,7 +4,6 @@ title: Early Easter
 date: 2020-04-05 16:05:00 -0700
 description: An infinite amount of candy
 tags:
-- Blog
 - Big Trip 2020
 - Road Trip
 - Texas

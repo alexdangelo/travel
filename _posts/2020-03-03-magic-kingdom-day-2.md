@@ -4,7 +4,6 @@ title: Magic Kingdom (Day 2)
 date: 2020-03-03 13:03:00 -0800
 description: We were escorted out through the backstage area...
 tags:
-- Blog
 - Big Trip 2020
 - Disney
 - Florida

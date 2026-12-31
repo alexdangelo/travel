@@ -4,7 +4,6 @@ title: Challenges in Route Planning
 date: 2020-03-28 15:28:00 -0700
 description: Sure enough, there were LOTS of police cars, lights flashing...
 tags:
-- Blog
 - Big Trip 2020
 - Florida
 - Road Trip
@@ -34,7 +33,7 @@ We took the scenic route to get to Alabama. Starting in Panama City, FL, we drov
 
 The houses and mansions are amazing. Beautiful and striking architecture, immaculate. All blindingly pure white or candy-colored pastels. And they keep going for miles and miles. Speed limit is only 25 MPH but in this case I'm glad it slow so we can take it in.
 
-![Pale green beach house raised on stilts](/travel/assets/uploads/2020-03-28-florida-elevated-beach-house.jpg)
+![Pale green beach house raised on stilts](/travel/assets/uploads/2020-03-28-florida-elevated-beach-house.jpg){:width="1024" height="1486"}
 
 The beaches are all white with turquoise water. It's just like what you see out of a movie. And every single beach is closed. And every state park is closed. And even National Seashore parks are closed. (Even Mexico Beach virtually closed the day after we were there*).
 

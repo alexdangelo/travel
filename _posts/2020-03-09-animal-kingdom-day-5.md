@@ -4,7 +4,6 @@ title: Animal Kingdom (Day 5)
 date: 2020-03-09 13:09:00 -0700
 description: The playground was truly his favorite part of the day.
 tags:
-- Blog
 - Big Trip 2020
 - Disney
 - Florida

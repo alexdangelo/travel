@@ -4,7 +4,6 @@ title: The saddest day in Little Kid's life
 date: 2020-03-06 13:06:00 -0800
 description: '"This is the most sad I got in my life"'
 tags:
-- Blog
 - Big Trip 2020
 image: /assets/uploads/2020-03-06-cracked-kindle-screen.jpg
 

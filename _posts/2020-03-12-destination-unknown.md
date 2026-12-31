@@ -4,7 +4,6 @@ title: Destination Unknown
 date: 2020-03-12 13:13:00 -0700
 description: Figuring out plan B, C, D, E, and F.
 tags:
-- Blog
 - Big Trip 2020
 - Disney
 image: /assets/uploads/2020-03-12-florida-map.png
@@ -30,4 +29,4 @@ Ideas
 * Go back home and pause the trip? Probably not. School has been cancelled for the next 1.5 months (to April 24) anyway.
 * Something else?
 
-![Phone alert announcing the temporary closure of Walt Disney World theme parks](/travel/assets/uploads/2020-03-12-disney-world-closure-notice.png)
+![Phone alert announcing the temporary closure of Walt Disney World theme parks](/travel/assets/uploads/2020-03-12-disney-world-closure-notice.png){:width="640" height="841"}

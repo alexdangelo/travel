@@ -4,7 +4,6 @@ title: Acting their age
 date: 2020-03-08 13:09:00 -0700
 description: This permeates every day and every activity.
 tags:
-- Blog
 - Big Trip 2020
 image: /assets/uploads/2020-03-08-palmetto-frond.jpg
 

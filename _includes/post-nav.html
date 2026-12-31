@@ -1,0 +1,20 @@
+<nav class="post-nav" aria-label="Previous and next posts">
+  {% if page.previous %}
+  <a href="{{ page.previous.url | relative_url }}" class="post-nav-item previous">
+    <img src="{{ page.previous.image | replace: '/uploads/', '/uploads/thumbs/' | append: '.webp' | relative_url }}" alt="" loading="lazy">
+    <span class="post-nav-body">
+      <span class="post-nav-label">{% include fa-angle-left-solid.svg %} Previous</span>
+      <span class="post-nav-title">{{ page.previous.title }}</span>
+    </span>
+  </a>
+  {% endif %}
+  {% if page.next %}
+  <a href="{{ page.next.url | relative_url }}" class="post-nav-item next">
+    <img src="{{ page.next.image | replace: '/uploads/', '/uploads/thumbs/' | append: '.webp' | relative_url }}" alt="" loading="lazy">
+    <span class="post-nav-body">
+      <span class="post-nav-label">Next {% include fa-angle-right-solid.svg %}</span>
+      <span class="post-nav-title">{{ page.next.title }}</span>
+    </span>
+  </a>
+  {% endif %}
+</nav>

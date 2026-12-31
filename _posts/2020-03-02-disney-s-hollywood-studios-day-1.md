@@ -5,7 +5,6 @@ date: 2020-03-02 13:02:00 -0800
 description: And thus concluded Little Kid's desire to go on any rides or shows or
   anything for the rest of the day.
 tags:
-- Blog
 - Big Trip 2020
 - Disney
 - Florida

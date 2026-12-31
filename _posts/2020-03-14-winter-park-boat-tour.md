@@ -5,7 +5,6 @@ date: 2020-03-14 13:14:00 -0700
 description: Went through canals between lakes, with multimillion dollar mansions
   lining the banks.
 tags:
-- Blog
 - Big Trip 2020
 - Florida
 image: /assets/uploads/2020-03-14-winter-park-scenic-boat-tour-tickets.jpg
@@ -17,6 +16,6 @@ Planning for the "World trip around America", booked the first couple of places 
 
 Today's activity: [Winter Park Scenic Boat Tour.](https://scenicboattours.com/) Went through canals between lakes, with multimillion dollar mansions lining the banks.
 
-![Large bird statue wearing a face mask at the scenic boat tour](/travel/assets/uploads/2020-03-14-winter-park-scenic-boat-tour-duck-mask-covid-19.jpg)
+![Large bird statue wearing a face mask at the scenic boat tour](/travel/assets/uploads/2020-03-14-winter-park-scenic-boat-tour-duck-mask-covid-19.jpg){:width="1200" height="900"}
 
-![Canal lined with large trees and dense green plants, seen from the tour boat](/travel/assets/uploads/2020-03-14-winter-park-scenic-boat-tour-canal.jpg)
+![Canal lined with large trees and dense green plants, seen from the tour boat](/travel/assets/uploads/2020-03-14-winter-park-scenic-boat-tour-canal.jpg){:width="1200" height="727"}

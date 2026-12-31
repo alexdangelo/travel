@@ -11,10 +11,6 @@
       margin-bottom: 0;
     }
   }
-
-  .recent-box .recent-list .recent-item {
-    width: 49%;
-  }
 }
 
 // Phones
@@ -51,8 +47,15 @@
     height: 380px;
   }
 
-  .recent-box .recent-list .recent-item {
-    width: 99%;
+  .post-nav {
+    flex-direction: column;
+  }
+
+  .post-nav-item {
+    width: 100%;
+    & + & {
+      margin-top: 5px;
+    }
   }
 
   .about-body .contact-list li {

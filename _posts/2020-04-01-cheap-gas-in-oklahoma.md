@@ -4,7 +4,6 @@ title: Cheap gas in Oklahoma
 date: 2020-04-01 16:01:00 -0700
 description: I never thought I'd see this again...
 tags:
-- Blog
 - Big Trip 2020
 - Road Trip
 image: /assets/uploads/2020-04-01-cheap-gas.jpg

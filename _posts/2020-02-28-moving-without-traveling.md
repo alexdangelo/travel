@@ -5,7 +5,6 @@ date: 2020-02-28 14:28:20 -0800
 description: We've spent the last week+ packing up the house and moving it into the garage...
 image: /assets/uploads/2020-02-28-moving-without-traveling.jpg
 tags:
-- Blog
 - Big Trip 2020
 ---
 We've spent the last week+ packing up the house and moving it into the garage, leaving the furniture and basics (dishes, towels, etc) behind. The house is being rented fully furnished.

@@ -5,7 +5,6 @@ date: 2020-02-29 13:00:00 -0800
 description: Little Kid was doing everything he could to prevent us from walking down
   the aisle to our seats on the airplane.
 tags:
-- Blog
 - Big Trip 2020
 - Florida
 image: /assets/uploads/2020-02-29-seattle-orlando-airplane-luggage.jpg

@@ -5,7 +5,9 @@ layout: home-page
   {% for post in paginator.posts %}
   <li>
     <div class="post-card">
-      <a href="{{ post.url | relative_url }}" class="post-card-image" style="background-image: url('{{ post.image | relative_url }}')" aria-hidden="true" tabindex="-1"></a>
+      <a href="{{ post.url | relative_url }}" class="post-card-image" aria-hidden="true" tabindex="-1">
+        <img src="{{ post.image | replace: '/uploads/', '/uploads/thumbs/' | append: '.webp' | relative_url }}" alt=""{% if forloop.index > 2 %} loading="lazy"{% endif %}>
+      </a>
       <div class="post-card-body">
         {% for tag in post.tags %}
         <a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}" class="tag">|&#32;{{ tag }}</a>

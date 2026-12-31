@@ -5,7 +5,6 @@ date: 2020-03-13 13:13:00 -0700
 description: We'll think more in the morning + look at alternatives like a road trip
   through national parks.
 tags:
-- Blog
 - Big Trip 2020
 image: /assets/uploads/2020-03-13-rv-dealer.jpg
 

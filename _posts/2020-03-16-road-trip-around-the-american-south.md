@@ -4,7 +4,6 @@ title: Road Trip around the American South
 date: 2020-03-16 15:16:00 -0700
 description: We're going on a road trip around the American South!
 tags:
-- Blog
 - Big Trip 2020
 - Road Trip
 image: /assets/uploads/2020-03-15-harry-p-leu-gardens-south-map.jpg

@@ -4,7 +4,6 @@ title: Success is not falling in the water
 date: 2020-03-27 15:27:00 -0700
 description: Success on the boat is no one falling in the water (and no one did).
 tags:
-- Blog
 - Big Trip 2020
 - Florida
 - Road Trip

@@ -4,7 +4,6 @@ title: Tornado Warning in Alabama
 date: 2020-03-31 15:31:00 -0700
 description: The phone blares an alert.
 tags:
-- Blog
 - Big Trip 2020
 - Road Trip
 - Alabama

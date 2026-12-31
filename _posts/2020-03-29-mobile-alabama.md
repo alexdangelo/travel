@@ -4,7 +4,6 @@ title: Mobile, Alabama
 date: 2020-03-29 15:29:00 -0700
 description: "...the jars were enormous and I'm just one person."
 tags:
-- Blog
 - Big Trip 2020
 - Road Trip
 - Alabama
@@ -25,14 +24,14 @@ Picked up groceries at the local Winn-Dixie supermarket. Not many people inside 
 
 The Mobile historic district is full of old antebellum-style homes (columns, verandas, elevated porches, etc), some immaculate, some in disrepair. The homes and businesses that you might think of when you think of the South, they're here. As well as what I image places in New Orleans may look like (I haven't been there).
 
-![Three buildings with green balconies in downtown Mobile](/travel/assets/uploads/2020-03-30-historic-downtown-mobile-alabama-collage.jpg)
+![Three buildings with green balconies in downtown Mobile](/travel/assets/uploads/2020-03-30-historic-downtown-mobile-alabama-collage.jpg){:width="1024" height="460"}
 
 A placard downtown indicates where one of the last slave markets stood. You can't tell terrible things happened here at one time just by looking.
 
 Nearby is the Longleaf Pine Forest, a representation on tens of acres of what used to extend to millions of acres. The saplings are like little bottle-brushes out of a Dr. Seuss book. Copious amounts of long pine needles, or pine straw, cover the forest floor.
 
-![Longleaf pine sapling with drooping needles](/travel/assets/uploads/2020-03-29-longleaf-pine.jpg)
+![Longleaf pine sapling with drooping needles](/travel/assets/uploads/2020-03-29-longleaf-pine.jpg){:width="1024" height="1536"}
 
 At night a little tree frog sits on the window under the porch light, easy access to the evening bugs that are attracted to it.
 
-![Collage of a small tree frog and a door lit by a porch light](/travel/assets/uploads/2020-03-30-tree-frog-mobile-alamaba-collage.jpg)
+![Collage of a small tree frog and a door lit by a porch light](/travel/assets/uploads/2020-03-30-tree-frog-mobile-alamaba-collage.jpg){:width="1024" height="467"}

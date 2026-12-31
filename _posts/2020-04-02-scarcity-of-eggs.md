@@ -4,7 +4,6 @@ title: Scarcity of Eggs
 date: 2020-04-02 16:02:00 -0700
 description: Get what you can get these days.
 tags:
-- Blog
 - Big Trip 2020
 - Road Trip
 - Texas

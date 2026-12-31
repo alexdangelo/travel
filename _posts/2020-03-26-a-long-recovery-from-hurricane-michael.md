@@ -5,7 +5,6 @@ date: 2020-03-26 15:28:00 -0700
 description: Panama City, Florida and the surrounding region is still recovering from
   Hurricane Michael
 tags:
-- Blog
 - Big Trip 2020
 - Florida
 - Road Trip
@@ -16,10 +15,10 @@ Panama City, Florida and the surrounding region is still recovering from [Hurric
 
 There are so many beautiful brand-new up-on-stilts houses along the beach (literally and unfortunately right on the beach).
 
-![Tall white beach house with balconies](/travel/assets/uploads/2020-03-26-florida-beach-house.jpg)
+![Tall white beach house with balconies](/travel/assets/uploads/2020-03-26-florida-beach-house.jpg){:width="1024" height="1337"}
 
 But in between are many homes and businesses with missing roofs, missing walls, and decaying in place. Many of the very thin and tall pine trees in the nearby forests are broken in half right about 15' high, the rest of the trunk falling over to make a triangle.
 
 Even along the bayou where we're staying, there are a couple mangled docks and half-submerged boats on the shore (and also plenty of pristine boats in the harbor too).
 
-![Sailboats docked in the harbor](/travel/assets/uploads/2020-03-26-boats-in-messalina-harbor-florida.jpg)
+![Sailboats docked in the harbor](/travel/assets/uploads/2020-03-26-boats-in-messalina-harbor-florida.jpg){:width="1024" height="768"}

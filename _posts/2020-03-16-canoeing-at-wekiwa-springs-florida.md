@@ -4,7 +4,6 @@ title: Canoeing at Wekiwa Springs, Florida
 date: 2020-03-16 15:16:00 -0700
 description: It's surprising how much work it takes to paddle back.
 tags:
-- Blog
 - Big Trip 2020
 - Florida
 - Parks
@@ -17,7 +16,7 @@ We learned first-hand that paddling upstream is harder than downstream.
 
 The four of us went canoeing down the Wekiwa River, which is shallow and crystal clear, with dense, lush tropical plans lining the sides. Or in some cases, a very tall palm tree growing out over the water, low enough to touch the top from the canoe. It's surprising how much work it takes to paddle back. And we didn't tip over! (there was a non-zero chance of that happening with two kids sitting in the middle).
 
-![View over the bow of a canoe on a calm, tree-lined river](/travel/assets/uploads/2020-03-16-canoe-palms-at-wekiwa-springs-state-park%20IMG_9154.jpg)
+![View over the bow of a canoe on a calm, tree-lined river](/travel/assets/uploads/2020-03-16-canoe-palms-at-wekiwa-springs-state-park.jpg){:width="1024" height="1365"}
 
 We learned what no-see-ums are today. The hard way.
 
@@ -25,7 +24,7 @@ Played in the natural springs at [Wekiwa Springs State Park](https://www.florida
 
 \[Update Mar 17: the next morning the spots had all disappeared. Phew!\]
 
-![People swimming in the clear green water of Wekiwa Springs](/travel/assets/uploads/2020-03-16-wekiwa-springs-state-park.jpg)
+![People swimming in the clear green water of Wekiwa Springs](/travel/assets/uploads/2020-03-16-wekiwa-springs-state-park.jpg){:width="1024" height="1365"}
 
 On the drive over, the kids worked through an activity book playing bingo (but with a list of things to look for when driving) and hangman (Little Kid knows how to spell one word (exit) and has Big Kid guessing for a while). The pleasant chatter of kids getting along is the best soundtrack.
 

@@ -5,7 +5,6 @@ date: 2020-03-18 15:18:00 -0700
 description: 'We learned about variables, truth tables, and how constants shift a
   line around. '
 tags:
-- Blog
 - Big Trip 2020
 image: /assets/uploads/2020-03-18-algebra-graph-homework-cereal-box.jpg
 

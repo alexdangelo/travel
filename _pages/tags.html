@@ -16,7 +16,7 @@ permalink: /tags/
     {% for post in tag[1] %}
     <div class="tag-list">
       <span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span>
-      <small><span>| {{ post.date | date_to_string }}</span></small>
+      <small><span>| {{ post.date | date: '%b %-d, %Y' }}</span></small>
     </div>
     {% endfor %}
   {% endfor %}

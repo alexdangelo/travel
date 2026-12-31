@@ -28,11 +28,13 @@ date: 2020-04-12 16:12:00 -0700
 description: One line for previews.
 image: /assets/uploads/photo.jpg
 tags:
-- Blog
+- Florida
 ---
 ```
 
-In the post body, include the `/travel` prefix: `![Alt text](/travel/assets/uploads/photo.jpg)`
+3. Run `sh scripts/thumbs.sh` to make the cover image's thumbnail for the home page (needs `brew install webp`).
+
+In the post body, include the `/travel` prefix and the image's pixel size, so the page doesn't jump as photos load: `![Alt text](/travel/assets/uploads/photo.jpg){:width="1600" height="1067"}`
 
 ## Credits
 

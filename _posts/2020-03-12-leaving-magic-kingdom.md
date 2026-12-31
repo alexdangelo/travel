@@ -4,7 +4,6 @@ title: Leaving Magic Kingdom
 date: 2020-03-12 13:12:00 -0700
 description: It wasn't until nearly 8pm that Little Kid wanted to go on rides...
 tags:
-- Blog
 - Big Trip 2020
 - Disney
 - Florida
