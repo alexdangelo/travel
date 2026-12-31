@@ -6,8 +6,9 @@ description: An infinite amount of candy
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-04-05-colorful-striped-easter-hershey-kisses.jpg
+- Road Trip
+- Texas
+image: /assets/uploads/2020-04-05-colorful-striped-easter-hershey-kisses.jpg
 
 ---
 Big Kid: "There's literally almost an infinite amount of candy"

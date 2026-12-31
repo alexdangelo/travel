@@ -6,8 +6,9 @@ description: It wasn't until nearly 8pm that Little Kid wanted to go on rides...
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-12-magic-kingdom-small-world-cup-pattern-detail.jpg
+- Disney
+- Florida
+image: /assets/uploads/2020-03-12-magic-kingdom-small-world-cup-pattern-detail.jpg
 
 ---
 It wasn't until nearly 8pm that Little Kid wanted to go on rides, with the exception of the Swiss Family Robinson Treehouse.

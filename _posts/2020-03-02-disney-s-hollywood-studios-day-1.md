@@ -7,8 +7,9 @@ description: And thus concluded Little Kid's desire to go on any rides or shows 
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-02-disney-world-survey-marker.jpg
+- Disney
+- Florida
+image: /assets/uploads/2020-03-02-disney-world-survey-marker.jpg
 
 ---
 Loud noises. Dark then bright. Environmental lighting. A shaking room. And flying straight down a snowy canyon and later being attacked.

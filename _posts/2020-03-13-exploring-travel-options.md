@@ -7,8 +7,7 @@ description: We'll think more in the morning + look at alternatives like a road 
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-13-rv-dealer.jpg
+image: /assets/uploads/2020-03-13-rv-dealer.jpg
 
 ---
 **Good news**: can get a full credit for cancelling the Orlando -> Argentina flight

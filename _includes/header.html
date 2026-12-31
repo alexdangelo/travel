@@ -2,27 +2,19 @@
   <div class="wrapper">
     <div class="header-flex">
       <div class="menu-icon-container">
-        <div class="menu-icon">
-          {% include fa-bars-solid.svg %}
-        </div>
+        <button type="button" class="menu-icon" aria-label="Open menu" aria-expanded="false">{% include fa-bars-solid.svg %}</button>
       </div>
       <nav class="main-nav">
-        <div class="menu-icon-close">
-          {% include fa-times-solid.svg %}
-        </div>
+        <button type="button" class="menu-icon-close" aria-label="Close menu">{% include fa-times-solid.svg %}</button>
         <ul>
-          <li><a href="{{site.baseurl}}/">Blog</a></li>
-          <li><a href="{{site.baseurl}}/about">About</a></li>
+          <li><a href="{{ '/' | relative_url }}">Blog</a></li>
+          <li><a href="{{ '/about/' | relative_url }}">About</a></li>
         </ul>
       </nav>
-      <p class="logo"><a href="{{site.baseurl}}/">{{ site.author }}</a></p>
+      <p class="logo"><a href="{{ '/' | relative_url }}">{{ site.author }}</a></p>
       <div class="search-icon-container">
-        <div class="search-icon">
-          <a>
-            {% include fa-search-solid.svg %}
-          </a>
-        </div>
+        <button type="button" class="search-icon" aria-label="Search">{% include fa-search-solid.svg %}</button>
       </div>
     </div>
   </div>
-</header> <!-- End Header -->
+</header>

@@ -1,39 +1,39 @@
-# Adam Blog is a minimal clear theme for Jekyll
+# Travels
 
-![Adam Blog - Imac](https://github.com/artemsheludko/adam-blog/blob/master/assets/img/adam-blog-imac.jpg?raw=true)
+Alex D'Angelo's travel blog: <https://alexdangelo.com/travel/>
 
-## Demo
+Built with [Jekyll](https://jekyllrb.com). GitHub Pages publishes every push to `master`.
 
-Check the theme in action [Demo](https://artemsheludko.github.io/adam-blog/)
+## Run locally
 
-The main page would look like this:
+Requires Ruby 3.3.
 
-![Main page preview](https://github.com/artemsheludko/adam-blog/blob/master/assets/img/adam-home-page.jpg?raw=true)
+```sh
+bundle install
+bundle exec jekyll serve
+```
 
-The post page would look like this:
+Open <http://localhost:4000/travel/>.
 
-![Post page preview](https://github.com/artemsheludko/adam-blog/blob/master/assets/img/adam-post-example.jpg?raw=true)
+## Add a post
 
-## Features
+1. Put images in `assets/uploads/`.
+2. Create `_posts/YYYY-MM-DD-title.md`:
 
-- [Google Fonts](https://fonts.google.com/)
-- [Font Awesome](http://fontawesome.io/)
-- [Disqus](https://disqus.com/)
-- [MailChimp](https://mailchimp.com/)
-- [Analytics](https://analytics.google.com/analytics/web/)
-- [Search](https://github.com/christian-fei/Simple-Jekyll-Search)
+```yaml
+---
+layout: post
+title: My post
+date: 2020-04-12 16:12:00 -0700
+description: One line for previews.
+image: /assets/uploads/photo.jpg
+tags:
+- Blog
+---
+```
 
-## Installation:
+In the post body, include the `/travel` prefix: `![Alt text](/travel/assets/uploads/photo.jpg)`
 
-Fork the ``master`` branch and delete ``gh-pages`` branch in it. This is important because ``gh-pages`` branch is used here only to host the blog. You should be using the master branch as the source and create a fresh ``gh-pages`` branch.
+## Credits
 
-## License
-
-GNU General Public License v3.0
-
-Icons from https://fontawesome.com/license
-
-## Donate
-
-<p>If you like the themes that I create you can become my sponsor on <a href="https://www.patreon.com/artemsheludko" target="_blank">Patreon</a>.
-<p align="center"><b>Thank you for your support ❤️</b></p>
+Based on [Adam Blog](https://github.com/artemsheludko/adam-blog) by Artem Sheludko. Icons by [Font Awesome](https://fontawesome.com/license). Fonts: Lato and Montserrat ([OFL](assets/fonts/)). Licensed under [GPL v3](LICENSE).

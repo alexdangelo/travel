@@ -1,0 +1,24 @@
+// Trimmed from normalize.css v7 (MIT): only the rules this site needs.
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+hr {
+  box-sizing: content-box;
+  height: 0;
+  overflow: visible;
+}
+
+small {
+  font-size: 80%;
+}
+
+button,
+input {
+  font-family: sans-serif;
+  font-size: 100%;
+  line-height: 1.15;
+  margin: 0;
+}

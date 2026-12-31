@@ -7,8 +7,9 @@ description: We made it into the park a minute after rope drop (when the park op
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-04-animal-kingdom-condiments-1.jpg
+- Disney
+- Florida
+image: /assets/uploads/2020-03-04-animal-kingdom-condiments-1.jpg
 
 ---
 We made it into the park a minute after rope drop (when the park opens). Amazing.

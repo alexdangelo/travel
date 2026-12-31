@@ -6,8 +6,9 @@ description: Get what you can get these days.
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-04-02-broken-eggs-amarillo-texas.jpg
+- Road Trip
+- Texas
+image: /assets/uploads/2020-04-02-broken-eggs-amarillo-texas.jpg
 
 ---
 Picked up groceries at Wal-Mart for a week in Amarillo, Texas. 

@@ -1,9 +1,5 @@
-source 'https://rubygems.org'
+source "https://rubygems.org"
 
-gem 'jekyll'
-
-group :jekyll_plugins do
-  gem "jekyll-paginate"
-  gem "jekyll-feed"
-  gem "jekyll-sitemap"
-end
+# Matches the versions GitHub Pages builds with: https://pages.github.com/versions/
+gem "github-pages", "~> 232", group: :jekyll_plugins
+gem "webrick" # needed by `jekyll serve` on Ruby 3+

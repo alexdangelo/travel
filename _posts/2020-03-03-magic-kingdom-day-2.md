@@ -6,8 +6,9 @@ description: We were escorted out through the backstage area...
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-03-disney-magic-kingdom-space-mountain-hawaiian-shirt-print.JPG
+- Disney
+- Florida
+image: /assets/uploads/2020-03-03-disney-magic-kingdom-space-mountain-hawaiian-shirt-print.JPG
 
 ---
 Big Kid and I exited the Tiki Room to find Parent at the exit with a giant grin on her face while holding a tray with four heaping cones of pineapple Dole Whip (it's like soft serve sorbet). A perk of being a parent with younger kids is they often don't finish their food, so we helped them finish theirs off.

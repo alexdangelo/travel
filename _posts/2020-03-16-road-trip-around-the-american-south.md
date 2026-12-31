@@ -6,8 +6,8 @@ description: We're going on a road trip around the American South!
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-15-harry-p-leu-gardens-south-map.jpg
+- Road Trip
+image: /assets/uploads/2020-03-15-harry-p-leu-gardens-south-map.jpg
 
 ---
 New plan: We're going on a road trip around the American South! 

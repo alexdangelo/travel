@@ -5,12 +5,6 @@
   margin-top: 30px;
   padding-bottom: 30px;
   border-bottom: 1px solid $lighten-gray;
-  .author-img {
-    width: 120px;
-    height: 120px;
-    margin-right: 30px;
-    border-radius: 100%;
-  }
   .author-desc {
     h2 {
       margin: 0 0 10px;
@@ -29,12 +23,12 @@
       &:first-child {
         margin-left: 0;
       }
-      a {
+      a, span {
         font-size: 18px;
         color: $dark-gray;
-        &:hover {
-          opacity: .8;
-        }
+      }
+      a:hover {
+        opacity: .8;
       }
     }
   }

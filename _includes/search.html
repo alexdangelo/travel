@@ -1,14 +1,12 @@
-<div class="search-box">
+<div class="search-box" data-index="{{ '/search.json' | relative_url }}">
   <div class="wrapper">
     <div class="search-grid">
       <form class="search-form">
-        <div id="search-container">
-          <input type="text" id="search-input" class="search" placeholder="Search">
-        </div>
+        <input type="text" id="search-input" class="search" placeholder="Search" aria-label="Search posts" autocomplete="off">
       </form>
-      <ul id="results-container" class="results-search"></ul>
+      <ul id="results-container" class="results-search" aria-live="polite"></ul>
       <div class="icon-close-container">
-        <div class="search-icon-close">{% include fa-times-solid.svg %}</div>
+        <button type="button" class="search-icon-close" aria-label="Close search">{% include fa-times-solid.svg %}</button>
       </div>
     </div>
   </div>

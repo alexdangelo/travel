@@ -32,6 +32,13 @@
   background-color: $white;
   padding: 25px 30px;
   transform: translate3d(-300px, 0, 0);
+  visibility: hidden; // keeps the closed menu out of the tab order
+  transition: visibility .4s;
+
+  .flex-container.active & {
+    visibility: visible;
+  }
+
   ul {
     padding: 15px 0 0;
     margin: 0;
@@ -61,15 +68,27 @@
   text-align: left;
 }
 
+.menu-icon {
+  width: 100%; // large tap target
+}
+
 .search-icon-container {
   width: 25%;
-  text-align: right;
+  .search-icon {
+    margin: -10px 0 -10px auto;
+  }
 }
 
 .menu-icon,
 .menu-icon-close,
-.search-icon a,
+.search-icon,
 .search-icon-close {
+  display: block;
+  background: none;
+  border: 0;
+  font-family: inherit;
+  line-height: 1.5;
+  text-align: left;
   cursor: pointer;
   font-size: 18px;
   color: $dark-purple;

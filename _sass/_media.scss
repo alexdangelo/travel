@@ -1,0 +1,72 @@
+// Tablets
+@media only screen and (max-width: 768px) {
+  .main-header .logo a {
+    font-size: 24px;
+  }
+
+  .post-card-box li {
+    width: 100%;
+    margin-bottom: 20px;
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .recent-box .recent-list .recent-item {
+    width: 49%;
+  }
+}
+
+// Phones
+@media only screen and (max-width: 480px) {
+  .wrapper {
+    max-width: 95%;
+  }
+
+  .page-content {
+    margin-top: -50px;
+    padding: 15px;
+  }
+
+  .header-page {
+    margin-bottom: 20px;
+    h1 {
+      font-size: 27px;
+      margin: 0 0 10px;
+    }
+  }
+
+  .main-header .logo a {
+    font-size: 21px;
+  }
+
+  .menu-icon,
+  .menu-icon-close,
+  .search-icon,
+  .search-icon-close {
+    font-size: 16px;
+  }
+
+  .page-image {
+    height: 380px;
+  }
+
+  .recent-box .recent-list .recent-item {
+    width: 99%;
+  }
+
+  .about-body .contact-list li {
+    margin-left: 5px;
+    a, span {
+      font-size: 16px;
+    }
+  }
+
+  .author-box {
+    flex-direction: column;
+    text-align: center;
+    .author-desc p {
+      margin: 0 0 15px;
+    }
+  }
+}

@@ -6,8 +6,9 @@ description: The phone blares an alert.
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-31-tornado-warning.png
+- Road Trip
+- Alabama
+image: /assets/uploads/2020-03-31-tornado-warning.png
 
 ---
 

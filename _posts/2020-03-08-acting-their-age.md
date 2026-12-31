@@ -6,8 +6,7 @@ description: This permeates every day and every activity.
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-08-palmetto-frond.jpg
+image: /assets/uploads/2020-03-08-palmetto-frond.jpg
 
 ---
 Big Kid is an expert at provoking Little Kid. Little Kid has his share of picking fights too. There is also plenty of whining about so many things. And often them testing limits.

@@ -1,47 +1,75 @@
-$(function () {
-  $('html').addClass ( 'dom-loaded' );
-  // Cache variables for increased performance on devices with slow CPUs.
-  var flexContainer = $('div.flex-container')
-  var searchBox = $('.search-box')
-  var searchClose = $('.search-icon-close')
-  var searchInput = document.getElementById('search-input');
+const page = document.querySelector('.flex-container');
+const menuButton = document.querySelector('.menu-icon');
+const searchBox = document.querySelector('.search-box');
+const searchButton = document.querySelector('.search-icon');
+const searchInput = document.querySelector('#search-input');
+const results = document.querySelector('#results-container');
+const MAX_RESULTS = 10;
 
-  // Menu Settings
-    $('.menu-icon, .menu-icon-close').on('click', function (e) {
-    e.preventDefault()
-    e.stopPropagation()
-    flexContainer.toggleClass('active')
-  })
+// Menu
+function toggleMenu(open) {
+  page.classList.toggle('active', open);
+  menuButton.setAttribute('aria-expanded', open);
+}
 
-  // Click outside of menu to close it
-    flexContainer.on('click', function (e) {
-    if (flexContainer.hasClass('active') && e.target.tagName !== 'A') {
-      flexContainer.removeClass('active')
-    }
-  })
+menuButton.addEventListener('click', (event) => {
+  event.stopPropagation();
+  toggleMenu(true);
+});
 
-  // Press Escape key to close menu
-  $(window).on('keydown', function (e) {
-    if (e.key === 'Escape') {
-      if (flexContainer.hasClass('active')) {
-        flexContainer.removeClass('active')
-      } else if (searchBox.hasClass('search-active')) {
-        searchBox.removeClass('search-active')
-      }
-    }
-  })
+// Anything but a link closes the open menu
+page.addEventListener('click', (event) => {
+  if (!event.target.closest('a')) toggleMenu(false);
+});
 
-  // Search Settings
-  $('.search-icon').on('click', function (e) {
-    e.preventDefault()
-    searchBox.toggleClass('search-active')
-    searchInput.focus()
+// Search
+let posts;
 
-    if (searchBox.hasClass('search-active')) {
-      searchClose.on('click', function (e) {
-    		e.preventDefault()
-    		searchBox.removeClass('search-active')
-    	})
-    }
-  })
-})
+function loadPosts() {
+  posts ??= fetch(searchBox.dataset.index).then((response) => response.json());
+  return posts;
+}
+
+function toggleSearch(open) {
+  searchBox.classList.toggle('search-active', open);
+  if (open) {
+    loadPosts();
+    searchInput.focus();
+  } else {
+    searchButton.focus();
+  }
+}
+
+function resultItem(post) {
+  const item = document.createElement('li');
+  const link = document.createElement('a');
+  link.href = post.url;
+  link.textContent = post.title;
+  item.append(link);
+  return item;
+}
+
+async function search() {
+  const allPosts = await loadPosts();
+  const query = searchInput.value.trim().toLowerCase(); // read after loading, so the latest text wins
+  const matches = allPosts.filter((post) => post.text.toLowerCase().includes(query));
+
+  if (!query) results.replaceChildren();
+  else if (!matches.length) results.textContent = 'No results found';
+  else results.replaceChildren(...matches.slice(0, MAX_RESULTS).map(resultItem));
+}
+
+searchButton.addEventListener('click', () => toggleSearch(true));
+document.querySelector('.search-icon-close').addEventListener('click', () => toggleSearch(false));
+searchInput.addEventListener('input', search);
+document.querySelector('.search-form').addEventListener('submit', (event) => event.preventDefault());
+
+document.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape') return;
+  if (page.classList.contains('active')) {
+    toggleMenu(false);
+    menuButton.focus();
+  } else if (searchBox.classList.contains('search-active')) {
+    toggleSearch(false);
+  }
+});

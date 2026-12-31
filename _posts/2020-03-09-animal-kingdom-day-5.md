@@ -6,8 +6,9 @@ description: The playground was truly his favorite part of the day.
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-09-green-plastic-buckets.jpg
+- Disney
+- Florida
+image: /assets/uploads/2020-03-09-green-plastic-buckets.jpg
 
 ---
 It's getting harder to get up early in the morning to make it to the park when it opens. The daylight saving time change ("spring forward") makes it even harder because it still feels like waking up 1 hour earlier than "regular" waking up early.

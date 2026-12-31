@@ -6,8 +6,9 @@ description: Need Mickey Mouse ears?
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-15-disney-lost-and-found-thrift-shop.jpg
+- Disney
+- Florida
+image: /assets/uploads/2020-03-15-disney-lost-and-found-thrift-shop.jpg
 
 ---
 We'll be on a road trip across the South and in hot weather. We need some things but they need to be inexpensive if/when we need to ditch them as the trip goes by. 

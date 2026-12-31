@@ -6,8 +6,8 @@ description: We're back!
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-04-12-big-trip-final-route.png
+- Road Trip
+image: /assets/uploads/2020-04-12-big-trip-final-route.png
 
 ---
 We're back!
@@ -16,4 +16,4 @@ Came home to a beautiful spring day, blue skies, perfect weather. The very first
 
 Overall it was a great trip. It wasn't the trip we had planned but it achieved everything I wanted: to see new places, time with family, and time to relax separately and together.
 
-![The route starting in Florida, through the South to Texas, and a northwest path to Washington.](https://www.alexdangelo.com/travel/assets/uploads/2020-04-12-big-trip-final-route-small.png)
+![The route starting in Florida, through the South to Texas, and a northwest path to Washington.](/travel/assets/uploads/2020-04-12-big-trip-final-route-small.png)

@@ -6,8 +6,8 @@ description: I never thought I'd see this again...
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-04-01-cheap-gas.jpg
+- Road Trip
+image: /assets/uploads/2020-04-01-cheap-gas.jpg
 
 ---
 $1.19/gal for gas.

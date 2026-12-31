@@ -6,8 +6,8 @@ description: We're taking a road trip! To our home in the Pacific Northwest!
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-19-road-trip-home-potential-route.png
+- Road Trip
+image: /assets/uploads/2020-03-19-road-trip-home-potential-route.png
 
 ---
 Let's try this again:
@@ -22,7 +22,7 @@ We'll keep being flexible especially as the world changes due to coronavirus / C
 
 We're looking into driving west through Texas to New Mexico, then north through Albuquerque and Santa Fe, then north through Utah+Idaho and Wyoming (for Yellowstone) and then west to Seattle. All completely tentative at this point but it hits a lot of amazing national parks and sights along the way, and these tend to be harder for us to get to than places on the West Coast.
 
-![](https://www.alexdangelo.com/travel/assets/uploads/2020-03-19-road-trip-home-potential-route.png)
+![Map of possible stops from Florida west through Texas and north to Washington](/travel/assets/uploads/2020-03-19-road-trip-home-potential-route.png)
 
 Key to map
 

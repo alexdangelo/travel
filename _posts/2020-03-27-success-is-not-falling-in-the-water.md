@@ -6,8 +6,9 @@ description: Success on the boat is no one falling in the water (and no one did)
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-27-pattern-on-panama-city-boat.jpg
+- Florida
+- Road Trip
+image: /assets/uploads/2020-03-27-pattern-on-panama-city-boat.jpg
 
 ---
 Lazy day. Laundry. Huge resistance to doing math or anything remotely related to learning. Writing. Parent and Big Kid took the pedal boat out to the bayou, Big Kid knew how to do everything (or tried to insist on doing everything). 

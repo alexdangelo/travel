@@ -6,8 +6,8 @@ description: Figuring out plan B, C, D, E, and F.
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-12-florida-map.png
+- Disney
+image: /assets/uploads/2020-03-12-florida-map.png
 
 ---
 Our trip is being decided for us. 
@@ -30,4 +30,4 @@ Ideas
 * Go back home and pause the trip? Probably not. School has been cancelled for the next 1.5 months (to April 24) anyway.
 * Something else?
 
-![](https://www.alexdangelo.com/travel/assets/uploads/2020-03-12-disney-world-closure-notice.png)
+![Phone alert announcing the temporary closure of Walt Disney World theme parks](/travel/assets/uploads/2020-03-12-disney-world-closure-notice.png)

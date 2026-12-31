@@ -3,7 +3,6 @@
 {% include head.html %}
 <body>
   {{ content }}
-  {% include javascripts.html %}
-  {% include analytics.html %}
+  <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
 </body>
 </html>

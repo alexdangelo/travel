@@ -6,8 +6,9 @@ description: We ignored our alarms to wake up in time for rope drop and slept in
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-10-magic-kingdom-castle-road-marker.jpg
+- Disney
+- Florida
+image: /assets/uploads/2020-03-10-magic-kingdom-castle-road-marker.jpg
 
 ---
 Early mornings, late nights, and going all day is really catching up with us, plus not sleeping great at night. We ignored our alarms to wake up in time for rope drop and slept in.

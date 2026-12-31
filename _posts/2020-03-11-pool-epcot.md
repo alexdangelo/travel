@@ -7,8 +7,9 @@ description: Big Kid was so excited to go swimming in the pool that they wanted 
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-11-epcot-spaceship-eart-detail.jpg
+- Disney
+- Florida
+image: /assets/uploads/2020-03-11-epcot-spaceship-eart-detail.jpg
 
 ---
 Big Kid was so excited to go swimming in the pool that they wanted to leave Epcot in the afternoon.

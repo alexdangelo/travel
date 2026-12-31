@@ -6,17 +6,17 @@ description: It was 5 minutes before the grocery store opened...
 tags:
 - Blog
 - Big Trip 2020
-author: ''
-image: https://www.alexdangelo.com/travel/assets/uploads/2020-03-17-st-patricks-leprechaun-andes-mints.jpg
+- Florida
+image: /assets/uploads/2020-03-17-st-patricks-leprechaun-andes-mints.jpg
 
 ---
 It was 5 minutes before the grocery store opened at 7am and there was already a gathering of 20-30 people waiting outside. People were cordial as the doors opened but I had a mixed sense of urgency. This was the second grocery store I'd been to this morning, and the three I went to yesterday morning were all out of most of what I needed. 
 
-![](https://www.alexdangelo.com/travel/assets/uploads/2020-03-17-sunrise-over-grocery-store-florida IMG_1173.jpg)
+![Sunrise over a grocery store parking lot](/travel/assets/uploads/2020-03-17-sunrise-over-grocery-store-florida%20IMG_1173.jpg)
 
 The toilet paper aisle was full of toilet paper! Grabbed two packs because we only have a few rolls left and it's unknown how much will be at future Airbnbs (like our previous Airbnb which came with 1 roll only). Stocked up on nonperishables: tuna, beans, beef jerky, as well as things that freeze and travel well (like bread and cheese).
 
-![](https://www.alexdangelo.com/travel/assets/uploads/2020-03-17-grocery-cart-with-toilet-paper.jpg)
+![Grocery cart with bread, toilet paper, jars and bottles](/travel/assets/uploads/2020-03-17-grocery-cart-with-toilet-paper.jpg)
 
 While we were sleeping the leprechauns came! They left little green rectangular mint chocolates (Andes) in unexpected places all over the house. In past years they also left little green four-leaf clover stickers all over our house but the ones in Florida must do things differently. 
 
