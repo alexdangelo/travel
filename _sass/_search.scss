@@ -12,8 +12,16 @@
   transform: translate(0, -100%) scale(0, 0);
 }
 
+.search-box .wrapper {
+  height: 100%;
+}
+
+// The field keeps its height and the results scroll in the space left below it
 .search-grid {
+  display: flex;
+  flex-direction: column;
   width: 60%;
+  height: 100%;
   margin: 0 auto;
 }
 
@@ -37,13 +45,18 @@
 .results-search {
   list-style: none;
   overflow: auto;
-  height: 90vh;
+  flex: 1;
+  min-height: 0;
   margin: 0;
   padding: 0;
   li {
     padding-bottom: 15px;
     margin-bottom: 15px;
     border-bottom: 1px solid $lighten-gray;
+
+    &.search-message {
+      border-bottom: 0;
+    }
 
     a {
       text-decoration: none;

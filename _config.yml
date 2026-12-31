@@ -10,6 +10,8 @@ github: alexdangelo
 
 gtag: G-TZC11K1VW8 # Google Analytics 4
 
+timezone: America/Los_Angeles # dates show the same wherever the site is built
+
 permalink: ":title/"
 paginate: 6
 paginate_path: /page:num/

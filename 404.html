@@ -4,13 +4,23 @@ title: Page not found
 permalink: /404.html
 sitemap: false
 ---
+{%- comment %} Real posts whose titles suit a missing page. {% endcomment %}
+{%- assign slugs = "destination-unknown where-disney-s-lost-and-found-goes challenges-in-route-planning exploring-travel-options" | split: " " %}
 <div class="small-wrapper">
   <div class="about-container">
-    <section class="about-header">
-      <p class="subtitle">This page doesn't exist. It may have moved, or the link may be wrong.</p>
-    </section>
-    <section class="about-body">
-      <p class="not-found-link"><a href="{{ '/' | relative_url }}">Back to the blog</a></p>
-    </section>
+    <div class="about-header">
+      <p class="subtitle">Page not found. You might try one of these instead:</p>
+      <ul class="not-found-posts">
+        {%- for slug in slugs %}
+        {%- assign post = site.posts | where: "slug", slug | first %}
+        {%- if post %}
+        <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+        {%- endif %}
+        {%- endfor %}
+      </ul>
+    </div>
+    <div class="about-body">
+      <p class="not-found-link"><a href="{{ '/' | relative_url }}">You can go home again</a></p>
+    </div>
   </div>
 </div>

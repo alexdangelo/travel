@@ -41,5 +41,5 @@ Stopped to get lunch. Take-out only of course, can't sit at the restaurant. Didn
 
 \*Mexico Beach rationalization for open then closed, 1 day apart
 
-* Open: [http://mexicobeachgov.com/pdfs/820632620015503.pdf](http://mexicobeachgov.com/pdfs/820632620015503.pdf "http://mexicobeachgov.com/pdfs/820632620015503.pdf")
-* Closed: [http://mexicobeachgov.com/pdfs/669332720104407.pdf](http://mexicobeachgov.com/pdfs/669332720104407.pdf "http://mexicobeachgov.com/pdfs/669332720104407.pdf")
+* Open: mexicobeachgov.com/pdfs/820632620015503.pdf (no longer online)
+* Closed: mexicobeachgov.com/pdfs/669332720104407.pdf (no longer online)

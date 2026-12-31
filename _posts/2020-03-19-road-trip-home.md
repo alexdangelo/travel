@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Road Trip Home
-date: 2020-03-19T22:19:00.000+00:00
+date: 2020-03-19 15:19:00 -0700
 description: We're taking a road trip! To our home in the Pacific Northwest!
 tags:
 - Big Trip 2020

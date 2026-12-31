@@ -56,6 +56,28 @@ a {
   outline-offset: -6px;
 }
 
+// Shown only when reached with the Tab key
+.skip-link {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 200;
+  padding: 10px 15px;
+  background-color: $white;
+  color: $dark-purple;
+  font-size: 14px;
+  text-transform: uppercase;
+  text-decoration: none;
+  &:not(:focus) {
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+}
+
 blockquote {
   border-left: 3px solid $dark-purple;
   padding-left: 18px;

@@ -3,10 +3,10 @@ layout: default
 ---
 <div class="flex-container">
   {% include header.html %}
-  <div class="content wrapper">
+  <main id="main" class="content wrapper">
     {{ content }}
-    {% include search.html %}
     {% include pagination.html %}
-  </div>
+  </main>
+  {% include search.html %}
   {% include footer.html %}
 </div>

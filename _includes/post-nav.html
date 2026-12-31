@@ -4,7 +4,7 @@
     <img src="{{ page.previous.image | replace: '/uploads/', '/uploads/thumbs/' | append: '.webp' | relative_url }}" alt="" loading="lazy">
     <span class="post-nav-body">
       <span class="post-nav-label">{% include fa-angle-left-solid.svg %} Previous</span>
-      <span class="post-nav-title">{{ page.previous.title }}</span>
+      <span class="post-nav-title">{{ page.previous.title | escape }}</span>
     </span>
   </a>
   {% endif %}
@@ -13,7 +13,7 @@
     <img src="{{ page.next.image | replace: '/uploads/', '/uploads/thumbs/' | append: '.webp' | relative_url }}" alt="" loading="lazy">
     <span class="post-nav-body">
       <span class="post-nav-label">Next {% include fa-angle-right-solid.svg %}</span>
-      <span class="post-nav-title">{{ page.next.title }}</span>
+      <span class="post-nav-title">{{ page.next.title | escape }}</span>
     </span>
   </a>
   {% endif %}

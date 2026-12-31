@@ -1,7 +1,7 @@
 ---
 layout: post
 title: St. Augustine, Florida
-date: 2020-03-21T22:21:00.000+00:00
+date: 2020-03-21 15:21:00 -0700
 description: St. Augustine is a colonial town in Florida
 tags:
 - Big Trip 2020

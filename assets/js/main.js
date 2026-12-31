@@ -4,7 +4,6 @@ const searchBox = document.querySelector('.search-box');
 const searchButton = document.querySelector('.search-icon');
 const searchInput = document.querySelector('#search-input');
 const results = document.querySelector('#results-container');
-const MAX_RESULTS = 10;
 
 // Menu
 function toggleMenu(open) {
@@ -26,18 +25,33 @@ page.addEventListener('click', (event) => {
 let posts;
 
 function loadPosts() {
-  posts ??= fetch(searchBox.dataset.index).then((response) => response.json());
+  posts ??= fetch(searchBox.dataset.index)
+    .then((response) => {
+      if (!response.ok) throw new Error(`Search index: HTTP ${response.status}`);
+      return response.json();
+    })
+    .catch((error) => {
+      posts = undefined; // try again on the next search
+      throw error;
+    });
   return posts;
 }
 
 function toggleSearch(open) {
   searchBox.classList.toggle('search-active', open);
   if (open) {
-    loadPosts();
+    loadPosts().catch(() => {}); // search() reports a failure
     searchInput.focus();
   } else {
     searchButton.focus();
   }
+}
+
+function messageItem(text) {
+  const item = document.createElement('li');
+  item.className = 'search-message';
+  item.textContent = text;
+  return item;
 }
 
 function resultItem(post) {
@@ -50,13 +64,19 @@ function resultItem(post) {
 }
 
 async function search() {
-  const allPosts = await loadPosts();
+  let allPosts;
+  try {
+    allPosts = await loadPosts();
+  } catch {
+    results.replaceChildren(messageItem('Search is unavailable. Check your connection and try again.'));
+    return;
+  }
   const query = searchInput.value.trim().toLowerCase(); // read after loading, so the latest text wins
   const matches = allPosts.filter((post) => post.text.toLowerCase().includes(query));
 
   if (!query) results.replaceChildren();
-  else if (!matches.length) results.textContent = 'No results found';
-  else results.replaceChildren(...matches.slice(0, MAX_RESULTS).map(resultItem));
+  else if (!matches.length) results.replaceChildren(messageItem('No results found'));
+  else results.replaceChildren(...matches.map(resultItem));
 }
 
 searchButton.addEventListener('click', () => toggleSearch(true));

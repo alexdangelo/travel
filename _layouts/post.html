@@ -3,6 +3,7 @@ layout: default
 ---
 <div class="flex-container">
   {% include header.html %}
+  <main id="main">
   <article class="article-page">
     <div class="page-image">
       <a href="{{ page.image | relative_url }}" class="cover-link" aria-label="View the full photo">
@@ -12,7 +13,7 @@ layout: default
     <div class="wrapper">
       <div class="page-content">
         <div class="header-page">
-          <h1 class="page-title">{{ page.title }}</h1>
+          <h1 class="page-title">{{ page.title | escape }}</h1>
           <div class="page-date"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%b %-d, %Y' }}</time></div>
           <nav class="page-nav" aria-label="Post navigation">
             {% if page.previous %}
@@ -36,6 +37,7 @@ layout: default
       </div>
     </div>
   </article>
+  </main>
   {% include search.html %}
   {% include footer.html %}
 </div>

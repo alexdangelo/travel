@@ -18,6 +18,12 @@
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+  {%- comment %} Fetch the fonts used at the top of the page early, so text doesn't change font after it appears. {% endcomment %}
+  {%- assign fonts = "montserrat lato-300" | split: " " %}
+  {%- if page.layout == 'post' %}{% assign fonts = fonts | push: "lato-400" %}{% elsif paginator %}{% assign fonts = fonts | push: "lato-700" %}{% endif %}
+  {%- for font in fonts %}
+  <link rel="preload" href="{{ '/assets/fonts/' | append: font | append: '.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  {%- endfor %}
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   {%- comment %} Fetch a page of this site when its link is hovered or pressed, so it opens faster. {% endcomment %}
   <script type="speculationrules">
