@@ -19,5 +19,9 @@
   <link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  {%- comment %} Fetch a page of this site when its link is hovered or pressed, so it opens faster. {% endcomment %}
+  <script type="speculationrules">
+    {"prefetch": [{"where": {"and": [{"href_matches": "{{ '/*' | relative_url }}"}, {"not": {"href_matches": "{{ '/assets/*' | relative_url }}"}}]}, "eagerness": "moderate"}]}
+  </script>
   {%- include gtag.html %}
 </head>

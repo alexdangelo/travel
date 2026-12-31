@@ -82,3 +82,13 @@ document.querySelectorAll('.page-content img').forEach((image) => {
   image.replaceWith(link);
   link.append(image);
 });
+
+// Left and right arrow keys move between posts
+document.addEventListener('keydown', (event) => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (event.target.closest('input, textarea, select')) return;
+  if (searchBox.classList.contains('search-active')) return;
+  const rel = { ArrowLeft: 'prev', ArrowRight: 'next' }[event.key];
+  const link = rel && document.querySelector(`.page-nav a[rel="${rel}"]`);
+  if (link) location.href = link.href;
+});
