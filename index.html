@@ -1,6 +1,9 @@
 ---
 layout: home-page
 ---
+{% if paginator.page == 1 %}
+<p class="start-link"><a href="{{ site.posts.last.url | relative_url }}">Big Trip 2020 &middot; Start at the beginning <span class="pagination-arrow">{% include fa-angle-right-solid.svg %}</span></a></p>
+{% endif %}
 <ol class="post-card-box clearfix">
   {% for post in paginator.posts %}
   <li>

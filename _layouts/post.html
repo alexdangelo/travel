@@ -5,7 +5,9 @@ layout: default
   {% include header.html %}
   <article class="article-page">
     <div class="page-image">
-      <img class="cover-image" src="{{ page.image | relative_url }}" alt="" fetchpriority="high">
+      <a href="{{ page.image | relative_url }}" class="cover-link" aria-label="View the full photo">
+        <img class="cover-image" src="{{ page.image | relative_url }}" alt="" fetchpriority="high">
+      </a>
     </div>
     <div class="wrapper">
       <div class="page-content">
@@ -22,7 +24,6 @@ layout: default
             {% endfor %}
           </div>
         </div>
-        {% include author-box.html %}
         {% include post-nav.html %}
       </div>
     </div>

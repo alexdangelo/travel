@@ -6,6 +6,11 @@
   background-color: $white;
   overflow: hidden;
 
+  .cover-link {
+    display: block;
+    height: 100%;
+  }
+
   .cover-image {
     display: block;
     height: 100%;
@@ -114,10 +119,10 @@
 
 .post-nav-label {
   display: block;
-  font-size: 10px;
+  font-size: 12px;
   text-transform: uppercase;
   svg {
-    height: 10px;
+    height: 12px;
     vertical-align: -1px;
   }
 }

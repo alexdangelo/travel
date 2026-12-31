@@ -73,3 +73,12 @@ document.addEventListener('keydown', (event) => {
     toggleSearch(false);
   }
 });
+
+// Photos in a post open full-size
+document.querySelectorAll('.page-content img').forEach((image) => {
+  if (image.closest('a')) return;
+  const link = document.createElement('a');
+  link.href = image.src;
+  image.replaceWith(link);
+  link.append(image);
+});

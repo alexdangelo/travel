@@ -2,9 +2,14 @@
   box-sizing: border-box;
 }
 
-html, body {
-  height: 100%;
+// The page slides right when the menu opens; clip that without making
+// <body> a second scroll container, which breaks scrolling on phones.
+html {
   overflow-x: hidden;
+}
+
+body {
+  overflow-x: clip;
 }
 
 html {
@@ -33,6 +38,22 @@ img {
 
 a {
   color: $dark-pink;
+}
+
+// Keyboard focus
+:focus-visible {
+  outline: 2px solid $dark-pink;
+  outline-offset: 2px;
+}
+
+// On top of photos, where pink would not show
+.post-card-body a:focus-visible,
+.cover-link:focus-visible {
+  outline-color: $white;
+}
+
+.cover-link:focus-visible {
+  outline-offset: -6px;
 }
 
 blockquote {

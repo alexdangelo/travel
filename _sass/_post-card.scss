@@ -1,5 +1,5 @@
 .post-card-box {
-  margin: 100px 0 100px;
+  margin: 100px 0 30px;
   padding: 0;
 
   li {
@@ -65,12 +65,31 @@
 
     .tag {
       text-decoration: none;
-      font-size: 10px;
+      font-size: 12px;
       text-transform: uppercase;
       color: $white;
       &:hover {
         text-decoration: underline;
       }
     }
+  }
+}
+
+// "Start at the beginning" sits in the gap above the first row of cards
+.start-link {
+  margin: 62px 0 13px;
+  line-height: 21px;
+  font-size: 14px;
+  text-transform: uppercase;
+  a {
+    text-decoration: none;
+    color: $dark-gray;
+    &:hover {
+      opacity: .8;
+      color: $dark-pink;
+    }
+  }
+  & + .post-card-box {
+    margin-top: 0;
   }
 }

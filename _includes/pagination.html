@@ -1,8 +1,11 @@
-<div class="pagination clearfix">
+{% if paginator.total_pages > 1 %}
+<nav class="pagination" aria-label="Pages">
   {% if paginator.previous_page %}
     <a href="{{ paginator.previous_page_path | relative_url }}" class="previous"><span class="pagination-arrow">{% include fa-angle-left-solid.svg %}</span> Previous</a>
   {% endif %}
+  <span class="page-count">Page {{ paginator.page }} of {{ paginator.total_pages }}</span>
   {% if paginator.next_page %}
     <a href="{{ paginator.next_page_path | relative_url }}" class="next">Next <span class="pagination-arrow">{% include fa-angle-right-solid.svg %}</span></a>
   {% endif %}
-</div>
+</nav>
+{% endif %}

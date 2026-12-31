@@ -24,9 +24,13 @@
     padding: 15px;
     border: none;
     border-bottom: 1px solid $lighten-gray;
-    outline: none;
+    outline: none; // the thicker underline below shows focus instead
     font-size: 21px;
     color: $dark-gray;
+    &:focus {
+      border-bottom: 2px solid $dark-purple;
+      padding-bottom: 14px;
+    }
   }
 }
 
